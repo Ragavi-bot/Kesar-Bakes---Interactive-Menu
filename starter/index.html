@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu and cart | Kesar Bakes</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="menu-data.js" defer></script>
+  <script src="cart.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Our menu</h1>
+    <!-- Filter buttons are made by app.js from the categories. aria-pressed shows which one is on. -->
+    <div class="filters" role="group" aria-label="Filter by category"></div>
+    <p id="menu-status" role="status"></p>
+    <ul id="menu" class="menu-grid"></ul>
+
+    <aside class="cart" aria-labelledby="cart-title">
+      <h2 id="cart-title">Your order</h2>
+      <ul id="cart-lines"></ul>
+      <p id="cart-empty">Your cart is empty.</p>
+      <label for="code">Offer code</label>
+      <input id="code" autocomplete="off">
+      <dl class="totals">
+        <dt>Subtotal</dt><dd id="subtotal">₹0</dd>
+        <dt>Discount</dt><dd id="discount">₹0</dd>
+        <dt>To pay</dt><dd id="payable">₹0</dd>
+      </dl>
+      <p id="delivery-note"></p>
+      <!-- Polite live region: "Added Eggless brownies (box of 6)" -->
+      <p id="cart-live" class="visually-hidden" aria-live="polite"></p>
+    </aside>
+
+    
+<section id="enquiry">
+  <h2>Send an Enquiry</h2>
+  <form id="enquiry-form" novalidate>
+    <label for="name">Your Name</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="phone">Phone Number</label>
+    <input type="tel" id="phone" name="phone" required>
+
+    <label for="item">Select Item</label>
+    <select id="item" name="item" required>
+      <option value="">Choose an item</option>
+    </select>
+
+    <label for="quantity">Quantity</label>
+    <input type="number" id="quantity" name="quantity" min="1" max="20" value="1" required>
+
+    <label for="date">Required Date</label>
+    <input type="date" id="date" name="date" required>
+
+    <label for="method">Order Method</label>
+    <select id="method" name="method" required>
+      <option value="">Choose delivery or pickup</option>
+      <option value="delivery">Delivery</option>
+      <option value="pickup">Pickup</option>
+    </select>
+
+    <label for="address">Delivery Address</label>
+    <textarea id="address" name="address"></textarea>
+
+    <button type="submit">Submit Enquiry</button>
+    <p id="form-message" role="status"></p>
+  </form>
+</section>
+
+  </main>
+</body>
+</html>

@@ -1,0 +1,271 @@
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.filters button[aria-pressed="true"] {
+  background: #4A2C21;
+  color: #FFF6E9;
+}
+
+.menu-grid {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+}
+
+
+/* Product menu alignment */
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  list-style: none;
+  padding: 20px 0;
+  margin: 0;
+  align-items: stretch;
+}
+
+.menu-card {
+  display: flex;
+  flex-direction: column;
+  background: #fffaf3;
+  border: 1px solid #ead8c5;
+  border-radius: 12px;
+  padding: 12px;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.menu-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
+.menu-card h3 {
+  font-size: 17px;
+  margin: 12px 0 8px;
+  color: #4A2C21;
+}
+
+.menu-card p {
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 5px 0;
+}
+
+.menu-card button {
+  margin-top: auto;
+  padding: 9px 14px;
+  background: #4A2C21;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  align-self: flex-start;
+}
+
+.menu-card button:hover {
+  background: #8B5E3C;
+}
+
+/* Responsive layout */
+
+@media (max-width: 900px) {
+  .menu-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 550px) {
+  .menu-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* Cart section alignment */
+
+.cart {
+  background: #fff8ef;
+  border: 1px solid #ead8c5;
+  border-radius: 12px;
+  padding: 24px;
+  margin: 30px 0;
+  max-width: 800px;
+}
+
+.cart h2 {
+  color: #4A2C21;
+  font-size: 24px;
+  margin-bottom: 18px;
+}
+
+#cart-lines {
+  list-style: none;
+  padding: 0;
+}
+
+.cart-line {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding: 14px;
+  margin-bottom: 12px;
+  background: white;
+  border-radius: 8px;
+}
+
+.cart-line h3 {
+  margin: 0;
+  flex: 1;
+  color: #4A2C21;
+}
+
+.cart button {
+  padding: 7px 12px;
+  border: none;
+  border-radius: 5px;
+  background: #4A2C21;
+  color: white;
+  cursor: pointer;
+}
+
+.totals {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  max-width: 350px;
+  margin-top: 20px;
+}
+
+.totals dd {
+  margin: 0;
+  text-align: right;
+  font-weight: bold;
+}
+
+#code {
+  padding: 9px;
+  border: 1px solid #cbb49c;
+  border-radius: 5px;
+}
+
+
+/* Enquiry form alignment */
+
+#enquiry {
+  max-width: 700px;
+  margin:30px 0;
+  padding: 30px;
+  background: #fff8ef;
+  border: 1px solid #ead8c5;
+  border-radius: 14px;
+}
+
+#enquiry h2 {
+  color: #4A2C21;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+#enquiry-form {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+#enquiry-form label {
+  font-weight: 600;
+  color: #4A2C21;
+  margin-top: 8px;
+}
+
+#enquiry-form input,
+#enquiry-form select,
+#enquiry-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #d8c3ae;
+  border-radius: 7px;
+  background: white;
+  font-size: 15px;
+}
+
+#enquiry-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+#enquiry-form button {
+  margin-top: 15px;
+  padding: 13px;
+  background: #4A2C21;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#enquiry-form button:hover {
+  background: #8B5E3C;
+}
+
+#form-message {
+  color: #4A2C21;
+  text-align: center;
+}
+
+/* Mobile responsive design */
+@media (max-width: 600px) {
+  body {
+    padding: 12px;
+  }
+
+  .menu-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .menu-card img {
+    height: 200px;
+  }
+
+  .cart {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 16px;
+  }
+
+  .cart-line {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  #enquiry {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 18px;
+  }
+
+  #enquiry-form input,
+  #enquiry-form select,
+  #enquiry-form textarea {
+    width: 100%;
+  }
+}

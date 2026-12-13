@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Interactive JavaScript Features - EdVyro project pack</title>
+<style>
+:root{--ink:#20152b;--copy:#4f5869;--accent:#6d28d9;--soft:#f4effc;--line:#e4dcef}
+*{box-sizing:border-box}
+body{margin:0;background:#faf8fd;color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{width:min(860px,calc(100% - 28px));margin:28px auto 56px}
+header{display:flex;gap:14px;align-items:center;margin-bottom:18px}
+header svg{width:46px;height:46px;flex:none}
+header span{font-weight:800;color:#4c1d95;letter-spacing:.01em}
+article{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(20px,5vw,42px)}
+.eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:clamp(1.9rem,5.5vw,2.8rem);line-height:1.08;margin:8px 0 12px;text-wrap:balance}
+h2{font-size:1.2rem;margin:34px 0 10px;padding-top:18px;border-top:1px solid var(--line)}
+p,li,td{color:var(--copy)}
+strong{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.chips span{padding:6px 11px;border-radius:999px;background:var(--soft);color:#4c1d95;font-weight:700;font-size:.85rem}
+.brief{background:var(--soft);border-radius:16px;padding:4px 20px;border-left:4px solid var(--accent)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{width:38%;word-break:break-word}
+code{font:600 .86rem ui-monospace,Consolas,monospace;color:#3b0764}
+ol,ul{padding-left:22px} li{margin:6px 0}
+.checklist li::marker{content:"\2610  ";color:var(--accent)}
+.submit{border:2px solid var(--accent);border-radius:16px;padding:6px 20px}
+footer{margin-top:22px;font-size:.85rem;color:#6b7280}
+footer a,article a{color:var(--accent)}
+@media print{body{background:#fff}main{width:100%;margin:0}article{border:0;padding:0}h2{break-after:avoid}}
+</style></head>
+<body><main>
+<header><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><g fill="#1364d8"><path fill-rule="evenodd" d="M2.028 11.25A10 10 0 0 1 12 2c-.83 0-1.57.364-2.18.921c-.605.554-1.116 1.328-1.53 2.242c-.416.92-.74 1.996-.959 3.163a20 20 0 0 0-.318 2.924zm0 1.5h4.985c.036 1.002.143 1.988.318 2.924c.22 1.167.543 2.243.959 3.163c.414.914.925 1.688 1.53 2.242c.61.557 1.35.921 2.18.921c-5.27 0-9.589-4.077-9.972-9.25" clip-rule="evenodd"/><path d="M12 2c.831 0 1.57.364 2.18.921c.605.554 1.117 1.328 1.53 2.242c.417.92.74 1.996.959 3.163c.175.936.282 1.922.318 2.924h4.985A10 10 0 0 0 12 2m4.669 13.674c-.219 1.167-.542 2.243-.959 3.163c-.413.914-.925 1.688-1.53 2.242c-.61.557-1.349.921-2.18.921c5.27 0 9.589-4.077 9.972-9.25h-4.985a20 20 0 0 1-.318 2.924"/><path d="M12 3.396c-.275 0-.63.117-1.043.495c-.416.38-.833.977-1.201 1.79c-.366.808-.663 1.784-.867 2.873c-.16.859-.26 1.768-.296 2.696h6.814a18.5 18.5 0 0 0-.296-2.696c-.204-1.09-.5-2.065-.867-2.872c-.368-.814-.784-1.41-1.2-1.791c-.414-.378-.769-.495-1.044-.495m-3.111 12.05c.204 1.09.501 2.065.867 2.873c.368.813.785 1.41 1.2 1.79c.414.379.77.496 1.044.496c.275 0 .63-.117 1.044-.495c.416-.381.832-.978 1.2-1.791c.366-.808.663-1.783.867-2.873c.161-.858.261-1.768.296-2.696H8.593c.035.928.135 1.838.296 2.696" opacity=".5"/></g></svg>
+<span>EdVyro project pack</span></header>
+<article>
+<div class="eyebrow">Web Development &middot; Task 3</div>
+<h1>Interactive JavaScript Features</h1>
+<p>Add JavaScript features to the bakery page: a menu filter, a cart that adds up the total and form checks before sending.</p>
+<div class="chips"><span>Beginner-friendly</span><span>4–6 hours</span><span>14 files</span><span>Pack 2026.12</span></div>
+<h2>The brief</h2>
+<div class="brief"><p>Customers asked Kesar Bakes for a way to build an order before messaging. The page from Task 2 shows the menu, but nothing on it reacts.</p><p>Render the menu from a JavaScript array with category filters, add a cart with quantities and a rupee total that survives a refresh, and check the enquiry form with JavaScript before it is sent.</p></div>
+<h2>What is in this pack</h2>
+<table><tr><td><code>starter/cart.js</code></td><td>Cart, totals, offer code, delivery gap, storage and form rules to write (pure functions).</td></tr><tr><td><code>starter/cart.test.js</code></td><td>8 node:test checks with the real menu: prices, rounding, limits, storage and form rules.</td></tr><tr><td><code>starter/menu.json</code></td><td>Menu as JSON (used by the tests, and by fetch() in the optional extension).</td></tr><tr><td><code>starter/menu-data.js</code></td><td>The menu as a JavaScript array, ready to render.</td></tr><tr><td><code>starter/index.html</code></td><td>Page skeleton: filter group, menu grid, cart with totals and a polite live region.</td></tr><tr><td><code>starter/app.js</code></td><td>DOM code: filters, cards, cart rendering and saving (TODOs, using the Cart functions).</td></tr><tr><td><code>starter/styles.css</code></td><td>A few styles to add to your Task 2 CSS.</td></tr><tr><td><code>starter/images/cakes.webp</code></td><td>Compressed 800 x 600 WebP for the cakes cards.</td></tr><tr><td><code>starter/images/cookies.webp</code></td><td>Compressed 800 x 600 WebP for the cookies cards.</td></tr><tr><td><code>starter/images/brownies-cupcakes.webp</code></td><td>Compressed 800 x 600 WebP for the brownies-cupcakes cards.</td></tr><tr><td><code>starter/images/banana-bread.webp</code></td><td>Compressed 800 x 600 WebP for the banana-bread cards.</td></tr><tr><td><code>cart_rules.md</code></td><td>The business rules the tests check, in plain words.</td></tr><tr><td><code>README_template.md</code></td><td>README; list each feature as the deliverable asks.</td></tr><tr><td><code>features_checklist.md</code></td><td>Feature checklist for the README.</td></tr></table>
+<h2>Start here: your first hour</h2>
+<ol><li>Run <code>node --test</code> in <code>starter/</code>: 8 failing tests.</li><li>Write <code>cart.js</code> until all tests pass (start with formatINR).</li><li>Wire <code>app.js</code>: filters, cards, cart, totals, saving.</li><li>Connect your enquiry form to <code>Cart.validateEnquiry</code>.</li><li>List each feature in the README with a short GIF or screenshots.</li></ol>
+<h2>Passing checklist</h2>
+<p>The reviewer checks each of these. Tick them off before you submit.</p>
+<ul class="checklist"><li>Keep the menu items in a JavaScript array, render the cards from it and add a filter button for each category.</li><li>Build a small cart where users add and remove items, change quantities and see the total in rupees.</li><li>Save the cart in localStorage so it stays after a refresh, and check the form fields with JavaScript before sending.</li><li>Put your work and a short explanation in one public or view-only link.</li></ul>
+<h2>What strong work looks like</h2>
+<ul><li>All tests pass and the page has no console errors.</li><li>Totals always correct, including the discount and the delivery gap.</li><li>Works with the keyboard; changes are announced.</li><li>Cart survives a refresh; broken saved data does not break the page.</li><li>Clear README feature list.</li></ul>
+<h2>Common mistakes</h2>
+<ul><li>Floating-point money (keep whole rupees).</li><li>Changing the cart array in place.</li><li>innerHTML with menu data.</li><li>Saving only on page close.</li><li>Letting the custom cake into the cart at ₹1,200.</li></ul>
+<h2>Free tools that work for this task</h2><p>Node.js 22.13+ (node --test), Browser DevTools (Application &gt; Local Storage), VS Code with Live Server.</p>
+<h2>What to submit</h2>
+<div class="submit"><p><strong>Deliverable:</strong> GitHub repository and live link, with a README that lists each feature.</p><p>Submit one public or view-only link. Put supporting files in the same repository, folder, or project page so one link is enough.</p>
+<p>Videos go on Google Drive shared as &ldquo;Anyone with the link&rdquo;. YouTube links are not accepted.</p></div>
+<footer><p>Every person, company, product and number in this pack is fictional and made by EdVyro for practice.
+You may use these files in your submission and your portfolio. Online guide for this task:
+<a href="https://edvyro.in/datasets/task-kits/web-development-task-3.html">https://edvyro.in/datasets/task-kits/web-development-task-3.html</a></p><p>Track icon: Solar Icons by 480 Design, CC BY 4.0.</p></footer>
+</article></main></body></html>
